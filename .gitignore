@@ -33,7 +33,7 @@
 /wp-content/cache/
 /wp-content/wflogs/        # Wordfence
 /wp-content/ai1wm-backups/ # All-in-One WP Migration
-/wp-content/themes/chirurg-ns/dist/
+/wp-content/themes/chirurg_ns/dist/
 
 # Tymczasowe pliki edytorów i systemów
 .DS_Store
