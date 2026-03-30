@@ -1,0 +1,72 @@
+# WordPress Core (nie wrzucamy – pobieramy zawsze z wordpress.org)
+/wp-admin/
+/wp-includes/
+/wp-*.php
+/license.txt
+/readme.html
+/xmlrpc.php
+/wp-links-opml.php
+/wp-trackback.php
+/wp-blog-header.php
+/wp-comments-post.php
+/wp-cron.php
+/wp-load.php
+/wp-login.php
+/wp-mail.php
+/wp-settings.php
+/wp-signup.php
+/wp-activate.php
+/wp-config-sample.php
+
+# Najważniejsze – pliki konfiguracyjne (zawierają hasła i dane wrażliwe)
+/wp-config.php
+/.htaccess                 # często zawiera reguły specyficzne dla serwera
+/php-error.log
+/error_log
+*.log
+
+# Uploady – nigdy nie wrzucamy zdjęć użytkowników na GitHub
+/wp-content/uploads/
+/wp-content/blogs.dir/
+/wp-content/upgrade/
+/wp-content/backup-db/
+/wp-content/cache/
+/wp-content/wflogs/        # Wordfence
+/wp-content/ai1wm-backups/ # All-in-One WP Migration
+/wp-content/themes/chirurg-ns/dist/
+
+# Tymczasowe pliki edytorów i systemów
+.DS_Store
+Thumbs.db
+*.bak
+*.swp
+*.swo
+*~
+.AppleDouble
+.LSOverride
+
+# Debug i cache narzędzi deweloperskich
+/debug.log
+/debug-bar-*
+/wp-content/debug.log
+
+# Popularne foldery cache wtyczek
+/wp-content/cache/*
+/wp-content/w3tc*
+/wp-content/litespeed*
+
+# foldery node / npm (jeśli będziesz używał webpacka, tailwinda itp. w motywie)
+/node_modules/
+/.npmrc
+/package-lock.json    # albo yarn.lock – wrzucasz tylko jeden z nich
+
+# pliki środowiskowe (jeśli kiedyś zaczniesz używać .env)
+/.env
+.env.local
+.env.*.local
+
+# pliki IDE / edytorów
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
